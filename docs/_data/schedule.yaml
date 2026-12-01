@@ -1645,8 +1645,8 @@
     name: 'P7 - Project Presentation'
     numDays: 2
   lecture:
-    link: ''
-    name: 'Course Review and Reflection'
+    link: 'https://github.com/cmu-intro-to-accessibility/cmu-intro-to-accessibility.github.io/raw/refs/heads/main/docs/lectures/23-course-review.pdf'
+    name: 'Course Review'
   reading:
     link: ''
     name: ''

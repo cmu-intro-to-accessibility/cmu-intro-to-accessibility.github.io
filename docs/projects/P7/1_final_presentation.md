@@ -22,7 +22,7 @@ Your deliverable for this project is a PDF of your slides. Submit this to Grades
 !!! warning "Presentation Attendance"
     For full credit, you will have to be on time for the presentation session (within 10 minutes of start time). If you are unable to attend in person, you have to send an email with justification to all instructors by Monday, November 23, 11am so that appropriate arrangements can be made. Exceptions to this notification deadline will only be made for unforseeable circumstances. 
 
-The goal of your presentation is primarly to share with the class (and your partner organization) the project to which you contributed and your experiences. Your presentation should comprise the following required elements:
+The goal of your presentation is primarily to share with the class (and your partner organization) the project to which you contributed and your experiences. Your presentation should comprise the following required elements:
 
 1. **Introductions** (1 slide for the team + 1 slide per teammate) 
 Introduce your team name, project title, partner organization, and the disabilities associated with clients of your partner organization. Then introduce each teammate, along with their assigned roles in the project. 
@@ -34,10 +34,10 @@ Describe the main concept behind your project. If it is an accessibility evaluat
 Take us through the project, organized by your user stories (not features). For accessibility evaluations, summarize your most important findings about the pre-existing site and the user stories you developed for your redesign. For design videos, summarize the important findings from your co-design workshop and draft video evaluation. For application solutions, describe the highest priority user stories that have been implemented in your solution. 
 
 1. **Project Demo** (4 minutes)
-For accessibility evaluations and applcation solutions: A demo of your redesign or the application you created, with everything working. Organize this demo around user stories, not features. For design visions, show us the final video.
+For accessibility evaluations and application solutions: A demo of your redesign or the application you created, with everything working. Organize this demo around user stories, not features. For design visions, show us the final video.
 
 1. **External Feedback** (1 slide)
-Desribe any external feedback (from outside your team) you received on your project during any of your evaluations.
+Describe any external feedback (from outside your team) you received on your project during any of your evaluations.
 
 1. **Reflection** (1 slide per teammate)
 Point out the coolest part of the project, the part of the project of which you are most proud, and the most important lesson you learned about accessibility or disabilities while working on the project. 
